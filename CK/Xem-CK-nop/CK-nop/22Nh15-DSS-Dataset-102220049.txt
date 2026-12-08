@@ -1,0 +1,11 @@
+Flickr User-POI Visits Dataset – Glasgow
+
+Trang dữ liệu của nhóm tác giả
+https://sites.google.com/site/limkwanhui/datacode
+
+Gói dữ liệu gốc data-ijcai15.zip trên Google Drive
+https://drive.google.com/file/d/1ryshHuWKnBijXJgvaSCv-KsSUhVGhpIJ/view
+
+Hai tệp Glasgow đã có trong Source-CK
+data/glasgow/POI-Glas.csv
+data/glasgow/userVisits-Glas.csv

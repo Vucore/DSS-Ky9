@@ -1,0 +1,7 @@
+Glasgow: 11,434 dòng ảnh, 2,836 lượt ghé sau khi gom, 2,227 chuyến.
+Train: 2,830 lượt ghé tại 25 POI. Tìm tuyến trong 8 POI.
+Chuyến test 733: Gallery of Modern Art → Glasgow Queen Street railway station → Buchanan Street
+Tuyến đề xuất: Gallery of Modern Art → Glasgow Queen Street railway station → Glasgow Royal Concert Hall → Buchanan Street
+Thời gian: 108.11/120 phút. Điểm: 222.4232.
+HiGHS khớp điểm tốt nhất khi duyệt 1,957 tuyến (35 tuyến vừa ngân sách).
+Precision 75.00% · Recall 100.00% · F1 85.71% · RMSE 53.58 phút.
